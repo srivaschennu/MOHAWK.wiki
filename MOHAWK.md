@@ -1,0 +1,15 @@
+# Introduction
+
+MOHAWK is a software prototype that brings together state of the art computational analysis of brain activity to benefit patients with severe brain injury at their bedside. This prototype includes algorithms to visualise and measure networks of brain activity in such patients. These outputs are designed to enable clinicians better diagnose the state of awareness in patients, and prognosticate recovery from disorders of consciousness.
+
+These networks are estimated by applying sophisticated signal processing methods to electrical activity data collected from patients' brains at their bedside, in collaboration with clinical partners. We have developed and validated metrics to characterise the networks measured with these data. Further, our pipeline applies machine learning to automatically classify the state of consciousness in individual patients based on their brain networks. Most importantly, the software prototype has been designed in such a way that it can be deployed along with high-density EEG systems at the bedside in rehabilitation centres where patients are resident.
+
+# Further Reading
+The underpinning academic research can be found in the following papers:
+
+Chennu, S., Annen, J., Wannez, S., Thibaut, A., Chatelle, C., Cassol, H., Martens, G., Schnakers, C., Gosseries, O., Menon, D. & Laureys, S. 2017. [Brain networks predict metabolism, diagnosis and prognosis at the bedside in disorders of consciousness](https://academic.oup.com/brain/article/doi/10.1093/brain/awx163/3896394/Brain-networks-predict-metabolism-diagnosis-and?guestAccessKey=37194adc-cf03-49fd-a505-5df2afce0b79). Brain, 140, 2120-2132.
+
+Bareham, C. A., Allanson, J., Roberts, N., Hutchinson, P. J. A., Pickard, J``. D., Menon, D. K. & Chennu, S. 2018. [Longitudinal Bedside Assessments of Brain Networks in Disorders of Consciousness: Case Reports From the Field](https://www.frontiersin.org/articles/10.3389/fneur.2018.00676/full). Front Neurol, 9, 676.
+
+Chennu, S., Finoia, P., Kamau, E., Allanson, J., Williams, G. B., Monti, M. M., Noreika, V., Arnatkeviciute, A., Canales-Johnson, A., Olivares, F., Cabezas-Soto, D., Menon, D. K., Pickard, J. D., Owen, A. M. & Bekinschtein, T. A. 2014. [Spectral signatures of reorganised brain networks in disorders of consciousness](http://www.ploscompbiol.org/article/info:doi/10.1371/journal.pcbi.1003887). PLOS Computational Biology, 10, e1003887.
+
