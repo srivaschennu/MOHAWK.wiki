@@ -9,7 +9,7 @@ The underpinning academic research can be found in the following papers:
 
 Chennu, S., Annen, J., Wannez, S., Thibaut, A., Chatelle, C., Cassol, H., Martens, G., Schnakers, C., Gosseries, O., Menon, D. & Laureys, S. 2017. [Brain networks predict metabolism, diagnosis and prognosis at the bedside in disorders of consciousness](https://academic.oup.com/brain/article/doi/10.1093/brain/awx163/3896394/Brain-networks-predict-metabolism-diagnosis-and?guestAccessKey=37194adc-cf03-49fd-a505-5df2afce0b79). Brain, 140, 2120-2132.
 
-Bareham, C. A., Allanson, J., Roberts, N., Hutchinson, P. J. A., Pickard, J``. D., Menon, D. K. & Chennu, S. 2018. [Longitudinal Bedside Assessments of Brain Networks in Disorders of Consciousness: Case Reports From the Field](https://www.frontiersin.org/articles/10.3389/fneur.2018.00676/full). Front Neurol, 9, 676.
+Bareham, C. A., Allanson, J., Roberts, N., Hutchinson, P. J. A., Pickard, J``. D., Menon, D. K. & Chennu, S. 2018. [Longitudinal Bedside Assessments of Brain Networks in Disorders of Consciousness: Case Reports From the Field](https://www.frontiersin.org/articles/10.3389/fneur.2018.00676/full). Frontiers in Neurology, 9, 676.
 
 Chennu, S., Finoia, P., Kamau, E., Allanson, J., Williams, G. B., Monti, M. M., Noreika, V., Arnatkeviciute, A., Canales-Johnson, A., Olivares, F., Cabezas-Soto, D., Menon, D. K., Pickard, J. D., Owen, A. M. & Bekinschtein, T. A. 2014. [Spectral signatures of reorganised brain networks in disorders of consciousness](http://www.ploscompbiol.org/article/info:doi/10.1371/journal.pcbi.1003887). PLOS Computational Biology, 10, e1003887.
 
