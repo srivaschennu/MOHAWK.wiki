@@ -22,3 +22,7 @@ Chennu, S., Annen, J., Wannez, S., Thibaut, A., Chatelle, C., Cassol, H., Marten
 Bareham, C. A., Allanson, J., Roberts, N., Hutchinson, P. J. A., Pickard, J``. D., Menon, D. K. & Chennu, S. 2018. [Longitudinal Bedside Assessments of Brain Networks in Disorders of Consciousness: Case Reports From the Field](https://www.frontiersin.org/articles/10.3389/fneur.2018.00676/full). Frontiers in Neurology, 9, 676.
 
 Chennu, S., Finoia, P., Kamau, E., Allanson, J., Williams, G. B., Monti, M. M., Noreika, V., Arnatkeviciute, A., Canales-Johnson, A., Olivares, F., Cabezas-Soto, D., Menon, D. K., Pickard, J. D., Owen, A. M. & Bekinschtein, T. A. 2014. [Spectral signatures of reorganised brain networks in disorders of consciousness](http://www.ploscompbiol.org/article/info:doi/10.1371/journal.pcbi.1003887). PLOS Computational Biology, 10, e1003887.
+
+# License
+
+MOHAWK is distributed open-source, and is licensed under the [GNU General Public License](https://www.gnu.org/licenses/gpl.html). It builds upon excellent open-source software including [EEGLAB](https://sccn.ucsd.edu/eeglab/index.php) and [FieldTrip](http://www.fieldtriptoolbox.org/), which are also similarly licensed.
