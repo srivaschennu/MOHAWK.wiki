@@ -25,4 +25,4 @@ Chennu, S., Finoia, P., Kamau, E., Allanson, J., Williams, G. B., Monti, M. M., 
 
 # License
 
-MOHAWK is distributed open-source, and is licensed under the [GNU General Public License](https://www.gnu.org/licenses/gpl.html). It builds upon excellent open-source software including [EEGLAB](https://sccn.ucsd.edu/eeglab/index.php) and [FieldTrip](http://www.fieldtriptoolbox.org/), which are also similarly licensed.
+MOHAWK is distributed open source, and is licensed under the [GNU General Public License](https://www.gnu.org/licenses/gpl.html). It builds upon excellent open source software including [EEGLAB](https://sccn.ucsd.edu/eeglab/index.php) and [FieldTrip](http://www.fieldtriptoolbox.org/), which are also similarly licensed.
