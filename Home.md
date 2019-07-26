@@ -6,7 +6,7 @@ These networks are estimated by applying sophisticated signal processing methods
 
 ![](https://github.com/srivaschennu/MOHAWK/blob/master/Chennu_et_al_2017.jpg)
 
-_> Brain networks in two behaviourally similar vegetative patients (left and middle), but one of whom imagined playing tennis (middle panel), alongside a healthy adult (right panel)._
+_Brain networks in two behaviourally similar vegetative patients (left and middle), but one of whom imagined playing tennis (middle panel), alongside a healthy adult (right panel). From Chennu et al., 2017, Brain_
 
 # Download
 
