@@ -4,6 +4,8 @@ MOHAWK is a software prototype that brings together state of the art computation
 
 These networks are estimated by applying sophisticated signal processing methods to electrical activity data collected from patients' brains at their bedside, in collaboration with clinical partners. We have developed and validated metrics to characterise the networks measured with these data. Further, our pipeline applies machine learning to automatically classify the state of consciousness in individual patients based on their brain networks. Most importantly, the software prototype has been designed in such a way that it can be deployed along with high-density EEG systems at the bedside in rehabilitation centres where patients are resident.
 
+![](https://github.com/srivaschennu/MOHAWK/blob/master/Chennu_et_al_2017.jpg)
+
 # Download
 
 The MOHAWK pipeline packaged up as a MATLAB App can be downloaded from github: 
